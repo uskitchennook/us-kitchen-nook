@@ -196,3 +196,44 @@ Buy it if you want everyday dishes that last for years, have kids or drop things
 The [Corelle 12-Piece Dinnerware Set](https://uskitchennook.com/corelle-12-piece-dinnerware-set/) is a genuinely useful buy-once set for the households it suits — and an honest disappointment if you buy it expecting heavy, formal dinnerware. Know which cook you are before you buy.
 
 — [US Kitchen Nook](https://uskitchennook.com/)
+
+
+## Potato Cutter for French Fries Review (2026): Honest Test, Pros, Cons & Who Should Buy It
+
+![Potato Cutter for French Fries](images/potato-cutter-hero.jpg)
+
+Most potato cutter reviews read the Amazon listing back to you. This one doesn't. We tested a [Potato Cutter for French Fries](https://uskitchennook.com/potato-cutter-for-french-fries/) in a real home kitchen — real potatoes, real frying, real messes — and here is what actually matters.
+
+WHAT IT IS
+A manual lever-press cutter: you drop a whole potato into the chamber, pull the long handle, and a stainless steel grid pushes it through into uniform sticks in one press — about 5 seconds per potato. The best-selling style is stainless steel with a 1/2-inch blade, a suction-cup base, and interchangeable grids (1/4-inch shoestring, 3/8-inch standard, 1/2-inch steak). No motor, no outlet, no batteries. It costs about the same as a decent chef's knife, once.
+
+WHAT IT DOES WELL
+Russet potatoes come out in fast, perfectly even sticks — and even matters, because fries of the same thickness cook at the same rate. No more half-burnt, half-raw batches from knife work. The long handle gives real leverage, so a normal russet feels almost effortless, and the suction base holds firm on a smooth counter. For Friday-night fries, air-fryer batches and meal prep, it genuinely earns its cabinet space.
+
+THE THICKNESS TEST (THE PART REVIEWS SKIP)
+Blade size decides the fry. 1/4-inch shoestring fries get the crispiest but dry out fast and burn if you look away. 3/8-inch is the restaurant standard — crisp outside, fluffy inside, the most forgiving. 1/2-inch steak fries stay soft in the middle and need longer in the oil or air fryer, or they come out pale and limp. If you only buy one blade, buy 3/8-inch. And soak the cut fries in cold water for 20–30 minutes before frying — nobody in the roundups tests this, but it washes off the surface starch and it is the difference between golden-crisp and soggy.
+
+Read the full tested review of the [Potato Cutter for French Fries](https://uskitchennook.com/potato-cutter-for-french-fries/) for the complete thickness and cleanup results.
+
+THE POTATO-BY-POTATO TRUTH
+Works great: russets (the fry potato — high starch, dry flesh, crisp exterior), and firm carrots, zucchini and cucumbers cut into sticks.
+Struggles: sweet potatoes need serious force — most people end up microwaving them 60–90 seconds first or quartering them, or the cutter stalls halfway. Waxy red or new potatoes bend and smear instead of cutting cleanly. If most of your fries are sweet potato fries, this tool will fight you every time.
+
+THE CLEANUP PROBLEM (THE PART REVIEWS SKIP)
+Cleaning is where the "5-second" promise falls apart: potato starch dries into the blade grid within minutes and hardens like glue. Rinse immediately — never let it sit. The grid is razor sharp, so never clean it with bare hands or a sponge; use a stiff brush under warm running water, and take the blade and pusher plate off first. Dry the blades right away, because cheaper steel rusts when left wet. Hand wash to keep the edge; the dishwasher is convenient but dulls blades faster. The whole job takes a couple of minutes, but it demands your full attention.
+
+DURABILITY, HONESTLY
+A stainless steel frame and cast-iron body last — the heavy models show no bending or flexing even after weeks of hard use. The weak points are the blade edge (it dulls over months and cannot be sharpened, only replaced) and the plastic pusher plate (it can chip or crack on cheap models). Flimsy plastic cutters break at the hinge; a solid steel one is a buy-once tool. Treat it as a russet-potato tool and it lasts for years; force raw sweet potatoes through it daily and something will give.
+
+MANUAL VS ELECTRIC
+Electric cutters push the potato for you and never stall on sweet potatoes, but they cost several times more, take up more counter space, and need an outlet. The manual lever cutter is cheaper, simpler, and faster to set up and wash. If you make fries once or twice a week, manual wins. If you cut fries daily for a crowd, electric is worth a look.
+
+WHO SHOULD BUY IT — AND WHO SHOULD SKIP IT
+Buy it if you make homemade fries most weeks, love russet fries from the air fryer or deep fryer, or want restaurant-even cuts without knife work. Skip it if you mainly make sweet potato fries, only fry once in a blue moon, hate washing small sharp parts, or your counters are wood — the suction base will not hold on a butcher block.
+
+VERDICT
+A potato cutter for French fries is a genuinely useful shortcut for the potatoes it handles well — and an honest disappointment if you buy it for sweet potatoes. Know which cook you are before you buy.
+
+More tested kitchen gadgets, organization tools and dining essentials from [US Kitchen Nook](https://uskitchennook.com/).
+
+Full tested review: [Potato Cutter for French Fries](https://uskitchennook.com/potato-cutter-for-french-fries/)
